@@ -5,6 +5,7 @@ function handleLogin() {
     
     if (usuario && password) {
         alert('¡Bienvenido, ' + usuario + '!');
+        window.location.href = "home.html";
     } else {
         alert('Por favor completa todos los campos');
     }
