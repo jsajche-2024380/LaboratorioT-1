@@ -1,0 +1,108 @@
+:root {
+    --negroHumo: #0a0a0a;
+    --azulProfundo: #1a1a3e;
+    --rosaNeon: #ff006e;
+    --purpuraElectrico: #8338ec;
+    --verdeAcido: #06ffa5;
+    --doradoMetalico: #ffd60a;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, var(--negroHumo) 0%, var(--azulProfundo) 100%);
+    min-height: 100vh;
+    padding: 40px 20px;
+    color: white;
+}
+
+.botonRegresar {
+    position: fixed;
+    top: 30px;
+    left: 30px;
+    padding: 12px 25px;
+    background: var(--doradoMetalico);
+    color: var(--negroHumo);
+    border-radius: 50px;
+    font-size: 1rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 20px rgba(255, 214, 10, 0.4);
+    z-index: 100;
+}
+
+.botonRegresar:hover {
+    background: var(--verdeAcido);
+    color: var(--azulProfundo);
+    transform: scale(1.05);
+    box-shadow: 0 8px 30px rgba(6, 255, 165, 0.6);
+}
+
+.headerFavoritos {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.tituloFavoritos {
+    font-size: 3rem;
+    color: var(--verdeAcido);
+    margin-bottom: 10px;
+}
+
+.contenedorFavoritos {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+.tarjetaFavorito {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    padding: 30px;
+    border: 2px solid transparent;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    position: relative;
+}
+
+.tarjetaFavorito:hover {
+    border-color: var(--verdeAcido);
+    transform: translateY(-5px);
+    box-shadow: 0 10px 40px rgba(6, 255, 165, 0.3);
+}
+
+.fotoFavorito {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: var(--purpuraElectrico);
+    margin: 0 auto 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    color: white;
+    border: 3px solid var(--verdeAcido);
+}
+
+.nombreFavorito {
+    font-size: 1.5rem;
+    color: var(--rosaNeon);
+    text-align: center;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.numeroFavorito {
+    font-size: 1.1rem;
+    color: rgba(255, 255, 255, 0.7);
+    text-align: center;
+}
