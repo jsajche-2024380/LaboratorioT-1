@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToDo List</title>
+    <link rel="stylesheet" href="styles/ToDoList.css">
+</head>
+<body>
+
+    <a href="Contactos.html" class="botonRegresar">← Regresar</a>
+
+    <header class="headerToDo">
+        <h1 class="tituloToDo">Lista de Pendientes</h1>
+    </header>
+
+    <main class="contenedorToDo">
+        <form id="formTarea" class="formularioTarea">
+            <input type="text" id="inputTarea" class="inputTarea" placeholder="Escribe tu pendiente..." required>
+            <select id="inputPrioridad" class="inputPrioridad">
+                <option value="1">Alta</option>
+                <option value="2">Media</option>
+                <option value="3">Baja</option>
+            </select>
+            <button type="submit" class="botonAgregar">Agregar</button>
+        </form>
+
+        <ul id="listaTareas" class="listaTareas"></ul>
+    </main>
+
+    <script src="JavaScript/ToDoList.js"></script>
+</body>
+</html>

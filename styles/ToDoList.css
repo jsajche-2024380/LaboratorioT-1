@@ -1,0 +1,158 @@
+:root {
+    --negroHumo: #0a0a0a;
+    --azulProfundo: #1a1a3e;
+    --rosaNeon: #ff006e;
+    --purpuraElectrico: #8338ec;
+    --verdeAcido: #06ffa5;
+    --doradoMetalico: #ffd60a;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, var(--negroHumo) 0%, var(--azulProfundo) 100%);
+    min-height: 100vh;
+    padding: 40px 20px;
+    color: white;
+}
+
+.botonRegresar {
+    position: fixed;
+    top: 30px;
+    left: 30px;
+    padding: 12px 25px;
+    background: var(--doradoMetalico);
+    color: var(--negroHumo);
+    border-radius: 50px;
+    font-size: 1rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 20px rgba(255, 214, 10, 0.4);
+    z-index: 100;
+}
+
+.botonRegresar:hover {
+    background: var(--verdeAcido);
+    color: var(--azulProfundo);
+    transform: scale(1.05);
+    box-shadow: 0 8px 30px rgba(6, 255, 165, 0.6);
+}
+
+.headerToDo {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.tituloToDo {
+    font-size: 2.5rem;
+    color: var(--verdeAcido);
+    font-weight: 800;
+}
+
+.contenedorToDo {
+    max-width: 600px;
+    margin: 0 auto;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 30px;
+    border-radius: 20px;
+    border: 2px solid var(--rosaNeon);
+    box-shadow: 0 10px 40px rgba(255, 0, 110, 0.2);
+}
+
+.formularioTarea {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.inputTarea, .inputPrioridad {
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    font-size: 1rem;
+    outline: none;
+}
+
+.inputTarea:focus, .inputPrioridad:focus {
+    border: 2px solid var(--verdeAcido);
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.botonAgregar {
+    padding: 12px 20px;
+    background: var(--rosaNeon);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.botonAgregar:hover {
+    background: var(--purpuraElectrico);
+    transform: scale(1.05);
+}
+
+.listaTareas {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.tarea {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 15px;
+    border-radius: 10px;
+    border-left: 4px solid var(--verdeAcido);
+}
+
+.textoTarea {
+    flex: 1;
+    margin-right: 10px;
+}
+
+.botonesAccion {
+    display: flex;
+    gap: 10px;
+}
+
+.botonEditar, .botonEliminar {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.botonEditar {
+    background: var(--doradoMetalico);
+    color: var(--negroHumo);
+}
+
+.botonEditar:hover {
+    background: var(--verdeAcido);
+    color: var(--azulProfundo);
+}
+
+.botonEliminar {
+    background: var(--rosaNeon);
+    color: white;
+}
+
+.botonEliminar:hover {
+    background: var(--purpuraElectrico);
+}
