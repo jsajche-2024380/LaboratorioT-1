@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mis Contactos</title>
+    <link rel="stylesheet" href="styles/Contactos.css">
+</head>
+<body>
+
+    <button class="botonNuevo">+ Nuevo Contacto</button>
+    <header class="headerContactos">
+        <h1 class="tituloContactos">Mis Contactos</h1>
+    </header>
+
+    
+    <div class="contenedorContactos">
+        
+        <!-- Contacto 1 -->
+        <div class="tarjetaContacto" onclick="mostrarDetalles(1)">
+            <div class="fotoContacto">JD</div>
+            <h3 class="nombreContacto">Juan Pérez</h3>
+            <p class="numeroContacto">+502 1234-5678</p>
+        </div>
+
+        <!-- Contacto 2 -->
+        <div class="tarjetaContacto" onclick="mostrarDetalles(2)">
+            <div class="fotoContacto">MG</div>
+            <h3 class="nombreContacto">María González</h3>
+            <p class="numeroContacto">+502 2345-6789</p>
+        </div>
+
+        <!-- Contacto 3 -->
+        <div class="tarjetaContacto" onclick="mostrarDetalles(3)">
+            <div class="fotoContacto">CR</div>
+            <h3 class="nombreContacto">Carlos Ramírez</h3>
+            <p class="numeroContacto">+502 3456-7890</p>
+        </div>
+
+        <!-- Contacto 4 -->
+        <div class="tarjetaContacto" onclick="mostrarDetalles(4)">
+            <div class="fotoContacto">AL</div>
+            <h3 class="nombreContacto">Ana López</h3>
+            <p class="numeroContacto">+502 4567-8901</p>
+        </div>
+
+        <!-- Contacto 5 -->
+        <div class="tarjetaContacto" onclick="mostrarDetalles(5)">
+            <div class="fotoContacto">PM</div>
+            
+            <h3 class="nombreContacto">Pedro Martínez</h3>
+            <p class="numeroContacto">+502 5678-9012</p>
+        </div>
+
+        <!-- Contacto 6 -->
+        <div class="tarjetaContacto" onclick="mostrarDetalles(6)">
+            <div class="fotoContacto">LC</div>
+            <h3 class="nombreContacto">Laura Castro</h3>
+            <p class="numeroContacto">+502 6789-0123</p>
+        </div>
+
+    </div>
+
+    
+    <div class="cuadroDetalles" id="cuadroDetalles" onmouseleave="ocultarDetalles()">
+        <h2 class="tituloDetalles" id="nombreDetalle">Nombre del Contacto</h2>
+        
+        <div class="itemDetalle">
+            <p class="labelDetalle">Teléfono</p>
+            <p class="valorDetalle" id="telefonoDetalle">+502 0000-0000</p>
+        </div>
+        
+        <div class="itemDetalle">
+            <p class="labelDetalle">Email</p>
+            <p class="valorDetalle" id="emailDetalle">email@ejemplo.com</p>
+        </div>
+        
+        <div class="itemDetalle">
+            <p class="labelDetalle">Dirección</p>
+            <p class="valorDetalle" id="direccionDetalle">Ciudad de Guatemala</p>
+        </div>
+        
+        <div class="itemDetalle">
+            <p class="labelDetalle">Empresa</p>
+            <p class="valorDetalle" id="empresaDetalle">Empresa S.A.</p>
+        </div>
+    </div>
+
+    <script src="/JavaScript/Contactos.js"></script>
+</body>
+</html>
