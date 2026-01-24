@@ -1,4 +1,4 @@
-// Base de datos de contactos
+
 const contactos = {
     1: {
         nombre: "Juan Pérez",
@@ -44,23 +44,23 @@ const contactos = {
     }
 };
 
-// Mostrar detalles del contacto
+
 function mostrarDetalles(idContacto) {
     const contacto = contactos[idContacto];
     const cuadro = document.getElementById('cuadroDetalles');
     
-    // Actualizar información
+ 
     document.getElementById('nombreDetalle').textContent = contacto.nombre;
     document.getElementById('telefonoDetalle').textContent = contacto.telefono;
     document.getElementById('emailDetalle').textContent = contacto.email;
     document.getElementById('direccionDetalle').textContent = contacto.direccion;
     document.getElementById('empresaDetalle').textContent = contacto.empresa;
     
-    // Mostrar cuadro
+  
     cuadro.classList.add('visible');
 }
 
-// Ocultar detalles cuando el mouse sale
+
 function ocultarDetalles() {
     const cuadro = document.getElementById('cuadroDetalles');
     cuadro.classList.remove('visible');
