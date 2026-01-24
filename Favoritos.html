@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Favoritos</title>
+    <link rel="stylesheet" href="styles/Favoritos.css">
+</head>
+<body>
+
+    <a href="Contactos.html" class="botonRegresar">← Regresar</a>
+
+    <header class="headerFavoritos">
+        <h1 class="tituloFavoritos">Contactos Favoritos</h1>
+    </header>
+
+    <div class="contenedorFavoritos">
+        <!-- Contacto 1 -->
+        <div class="tarjetaFavorito" onclick="mostrarDetalles(1)">
+            <div class="fotoFavorito">JP</div>
+            <h3 class="nombreFavorito">Juan Pérez</h3>
+            <p class="numeroFavorito">+502 1234-5678</p>
+        </div>
+
+        <!-- Contacto 2 -->
+        <div class="tarjetaFavorito" onclick="mostrarDetalles(2)">
+            <div class="fotoFavorito">MG</div>
+            <h3 class="nombreFavorito">María González</h3>
+            <p class="numeroFavorito">+502 2345-6789</p>
+        </div>
+
+        <!-- Contacto 3 -->
+        <div class="tarjetaFavorito" onclick="mostrarDetalles(3)">
+            <div class="fotoFavorito">CR</div>
+            <h3 class="nombreFavorito">Carlos Ramírez</h3>
+            <p class="numeroFavorito">+502 3456-7890</p>
+        </div>
+    </div>
+
+    <div class="cuadroDetalles" id="cuadroDetalles" onmouseleave="ocultarDetalles()">
+        <h2 class="tituloDetalles" id="nombreDetalle">Nombre del Contacto</h2>
+        
+        <div class="itemDetalle">
+            <p class="labelDetalle">Teléfono</p>
+            <p class="valorDetalle" id="telefonoDetalle">+502 0000-0000</p>
+        </div>
+        
+        <div class="itemDetalle">
+            <p class="labelDetalle">Email</p>
+            <p class="valorDetalle" id="emailDetalle">email@ejemplo.com</p>
+        </div>
+        
+        <div class="itemDetalle">
+            <p class="labelDetalle">Dirección</p>
+            <p class="valorDetalle" id="direccionDetalle">Ciudad de Guatemala</p>
+        </div>
+        
+        <div class="itemDetalle">
+            <p class="labelDetalle">Empresa</p>
+            <p class="valorDetalle" id="empresaDetalle">Empresa S.A.</p>
+        </div>
+    </div>
+
+    <script src="JavaScript/Favoritos.js"></script>
+</body>
+</html>
