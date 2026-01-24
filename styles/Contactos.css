@@ -59,6 +59,30 @@ body {
     box-shadow: 0 8px 30px rgba(131, 56, 236, 0.6);
 }
 
+.botonFavoritos {
+    position: fixed;
+    top: 90px; /* debajo del botón Nuevo */
+    right: 30px;
+    padding: 15px 30px;
+    background: var(--doradoMetalico);
+    color: var(--negroHumo);
+    border: none;
+    border-radius: 50px;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 20px rgba(255, 214, 10, 0.4);
+    z-index: 100;
+}
+
+.botonFavoritos:hover {
+    background: var(--verdeAcido);
+    color: var(--azulProfundo);
+    transform: scale(1.05);
+    box-shadow: 0 8px 30px rgba(6, 255, 165, 0.6);
+}
+
 
 .contenedorContactos {
     max-width: 1200px;
