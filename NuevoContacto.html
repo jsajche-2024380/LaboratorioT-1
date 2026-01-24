@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuevo Contacto</title>
+    <link rel="stylesheet" href="style/NuevoContacto.css">
+</head>
+<body>
+    <a href="Contactos.html" class="botonRegresar">← Regresar</a>
+
+    <header class="headerNuevoContacto">
+        <h1 class="tituloNuevoContacto">Agregar Nuevo Contacto</h1>
+    </header>
+
+    <main class="contenedorFormulario">
+        <form class="formularioContacto">
+            <div class="campoFormulario">
+                <label for="nombre" class="labelFormulario">Nombre completo</label>
+                <input type="text" id="nombre" class="inputFormulario" placeholder="Ej. Juan Pérez">
+            </div>
+
+            <div class="campoFormulario">
+                <label for="telefono" class="labelFormulario">Teléfono</label>
+                <input type="tel" id="telefono" class="inputFormulario" placeholder="Ej. +502 1234-5678">
+            </div>
+
+            <div class="campoFormulario">
+                <label for="email" class="labelFormulario">Correo electrónico</label>
+                <input type="email" id="email" class="inputFormulario" placeholder="Ej. juan@email.com">
+            </div>
+
+            <div class="campoFormulario">
+                <label for="direccion" class="labelFormulario">Dirección</label>
+                <input type="text" id="direccion" class="inputFormulario" placeholder="Ej. Zona 10, Ciudad de Guatemala">
+            </div>
+
+            <div class="campoFormulario">
+                <label for="empresa" class="labelFormulario">Empresa</label>
+                <input type="text" id="empresa" class="inputFormulario" placeholder="Ej. Tech Solutions">
+            </div>
+
+            <button type="button" class="botonFormulario">Guardar contacto</button>
+        </form>
+    </main>
+
+    <script src="JavaScript/NuevoContacto.js"></script>
+</body>
+</html>

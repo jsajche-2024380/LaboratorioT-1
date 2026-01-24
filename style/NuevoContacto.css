@@ -1,0 +1,120 @@
+:root {
+    --negroHumo: #0a0a0a;
+    --azulProfundo: #1a1a3e;
+    --rosaNeon: #ff006e;
+    --purpuraElectrico: #8338ec;
+    --verdeAcido: #06ffa5;
+    --doradoMetalico: #ffd60a;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, var(--negroHumo) 0%, var(--azulProfundo) 100%);
+    min-height: 100vh;
+    padding: 40px 20px;
+    color: white;
+}
+
+.headerNuevoContacto {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.tituloNuevoContacto {
+    font-size: 2.5rem;
+    color: var(--verdeAcido);
+    font-weight: 800;
+}
+
+.contenedorFormulario {
+    max-width: 600px;
+    margin: 0 auto;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 30px;
+    border-radius: 20px;
+    border: 2px solid var(--rosaNeon);
+    box-shadow: 0 10px 40px rgba(255, 0, 110, 0.2);
+}
+
+.formularioContacto {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.campoFormulario {
+    display: flex;
+    flex-direction: column;
+}
+
+.labelFormulario {
+    font-size: 1rem;
+    color: var(--verdeAcido);
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.inputFormulario {
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    font-size: 1rem;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.inputFormulario:focus {
+    border: 2px solid var(--verdeAcido);
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.botonFormulario {
+    padding: 15px;
+    background: var(--rosaNeon);
+    color: white;
+    border: none;
+    border-radius: 50px;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 20px rgba(255, 0, 110, 0.4);
+}
+.botonRegresar {
+    position: fixed;
+    top: 30px;
+    left: 30px;
+    padding: 12px 25px;
+    background: var(--doradoMetalico);
+    color: var(--negroHumo);
+    border: none;
+    border-radius: 50px;
+    font-size: 1rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 20px rgba(255, 214, 10, 0.4);
+    z-index: 100;
+}
+
+.botonRegresar:hover {
+    background: var(--verdeAcido);
+    color: var(--azulProfundo);
+    transform: scale(1.05);
+    box-shadow: 0 8px 30px rgba(6, 255, 165, 0.6);
+}
+
+
+.botonFormulario:hover {
+    background: var(--purpuraElectrico);
+    transform: scale(1.05);
+    box-shadow: 0 8px 30px rgba(131, 56, 236, 0.6);
+}
