@@ -56,7 +56,7 @@ body {
 }
 
 .contenedorFavoritos {
-    max-width: 1000px;
+    max-width: 1200px;
     margin: 0 auto;
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -105,4 +105,79 @@ body {
     font-size: 1.1rem;
     color: rgba(255, 255, 255, 0.7);
     text-align: center;
+}
+
+/* Detalles del contacto */
+.cuadroDetalles {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0);
+    background: rgba(26, 26, 62, 0.98);
+    border: 3px solid var(--rosaNeon);
+    border-radius: 20px;
+    padding: 40px;
+    width: 90%;
+    max-width: 500px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.8);
+    z-index: 1000;
+    opacity: 0;
+    transition: all 0.3s ease;
+}
+
+.cuadroDetalles.visible {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+}
+
+.tituloDetalles {
+    font-size: 2rem;
+    color: var(--doradoMetalico);
+    text-align: center;
+    margin-bottom: 30px;
+    font-weight: 800;
+}
+
+.itemDetalle {
+    margin-bottom: 20px;
+    padding: 15px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+    border-left: 4px solid var(--verdeAcido);
+}
+
+.labelDetalle {
+    font-size: 0.9rem;
+    color: var(--verdeAcido);
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.valorDetalle {
+    font-size: 1.1rem;
+    color: white;
+}
+
+/* Responsive */
+@media (max-width: 968px) {
+    .contenedorFavoritos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 640px) {
+    .contenedorFavoritos {
+        grid-template-columns: 1fr;
+    }
+
+    .tituloFavoritos {
+        font-size: 2rem;
+    }
+
+    .botonRegresar {
+        top: 20px;
+        left: 20px;
+        padding: 12px 20px;
+        font-size: 0.9rem;
+    }
 }
